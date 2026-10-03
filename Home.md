@@ -44,8 +44,8 @@
 ## 快速上手
 
 ```bash
-git clone https://github.com/peet2269/peet-panel.git
-cd peet-panel
+git clone https://github.com/peet2269/ppanel.git
+cd ppanel
 cp services.example.json config.json
 vim config.json          # 改成你自己的服务
 python3 server.py        # 打开 http://127.0.0.1:8090
